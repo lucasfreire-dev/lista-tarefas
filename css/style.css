@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+section {
+  width: 312px;
+  margin: 30px auto;
+}
+
+@media screen and (min-width: 768px) {
+  section {
+    width: 690px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  section {
+    width: 920px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  section {
+    width: 1200px;
+  }
+}
